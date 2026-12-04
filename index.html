@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>Kablo TV Kabuk</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Bağlanma ekranı -->
+<div id="ekran-baglan" class="ekran">
+  <h1>Kablo TV</h1>
+  <p id="durum">Bağlanılıyor…</p>
+  <p id="ipucu" class="kucuk"></p>
+</div>
+
+<!-- Teşhis ekranı -->
+<div id="ekran-teshis" class="ekran gizli">
+  <h1>Teşhis</h1>
+  <pre id="teshis-cikti"></pre>
+  <div class="dugmeler">
+    <button data-eylem="yine">Siteyi aç</button>
+    <button data-eylem="icinde">Uygulama içinde dene</button>
+    <button data-eylem="ayar">Geri</button>
+  </div>
+</div>
+
+<!-- Hata ekranı -->
+<div id="ekran-hata" class="ekran gizli">
+  <h1>Bağlantı kurulamadı</h1>
+  <p id="hata-mesaj"></p>
+  <ul class="ipuclari">
+    <li><b>TV'nin tarih ve saati doğru mu?</b> Sertifika hatalarının en sık nedeni budur.
+        Ayarlar → Genel → Sistem Yöneticisi → Saat → "Otomatik" yapın.</li>
+    <li><b>TV yazılımı güncel mi?</b> Eski yazılımlar yeni güvenlik sertifikalarını tanımaz.
+        Ayarlar → Destek → Yazılım Güncelleme.</li>
+    <li>Web adresinin doğru olduğundan emin olun.</li>
+  </ul>
+  <p class="kucuk">Kayıtlı adres: <span id="hata-url"></span><br>TV saati: <span id="tv-saat"></span></p>
+  <div class="dugmeler">
+    <button data-eylem="tekrar">Tekrar dene</button>
+    <button data-eylem="yine">Yine de aç</button>
+    <button data-eylem="ayar">Adresi değiştir</button>
+    <button data-eylem="teshis">Teşhis</button>
+    <button data-eylem="cikis">Çıkış</button>
+  </div>
+</div>
+
+<!-- Ayar ekranı -->
+<div id="ekran-ayar" class="ekran gizli">
+  <h1>Web adresi</h1>
+  <p>Kablo TV'nin web sürümünün adresini girin (örnek: https://site-adresi.com.tr).<br>
+     Kutucuğa gelip OK'e basınca ekran klavyesi açılır.<br>
+     Site açıkken: <b>sarı tuş</b> bu ekrana döner, <b>kırmızı tuş</b> hata panelini açar/kapatır.</p>
+  <input id="url-girdi" type="url" autocomplete="off" spellcheck="false">
+  <div class="dugmeler">
+    <button data-eylem="kaydet">Kaydet ve aç</button>
+    <button data-eylem="ayar-teshis">Teşhis</button>
+    <button data-eylem="cikis">Çıkış</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

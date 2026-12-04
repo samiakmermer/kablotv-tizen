@@ -1,0 +1,24 @@
+# Tizen Studio derleme çıktıları
+.buildResult/
+.sign/
+*.wgt
+author-signature.xml
+signature1.xml
+
+# Tizen Studio / Eclipse proje dosyaları (her bilgisayarda farklı)
+.project
+.tproject
+.settings/
+
+# Sertifikalar ve parolalar: asla depoya koymayın
+*.p12
+*.pfx
+*.pem
+*.crt
+*.cer
+*.xml.bak
+
+# İşletim sistemi
+Thumbs.db
+Desktop.ini
+.DS_Store
