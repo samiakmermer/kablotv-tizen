@@ -1,0 +1,30 @@
+html, body {
+  margin: 0; width: 1920px; height: 1080px; overflow: hidden;
+  background: #0c346e; color: #fff;
+  font-family: "SamsungOne", "Tizen Sans", Arial, sans-serif;
+}
+.ekran { padding: 120px 160px; box-sizing: border-box; height: 100%; }
+.gizli { display: none; }
+h1 { font-size: 72px; margin: 0 0 40px; }
+p { font-size: 36px; line-height: 1.4; margin: 0 0 30px; }
+.kucuk { font-size: 28px; opacity: .75; }
+.ipuclari { font-size: 32px; line-height: 1.5; margin: 0 0 30px; padding-left: 40px; }
+.ipuclari li { margin-bottom: 14px; }
+#ekran-baglan { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+#ekran-baglan.gizli { display: none; }
+.dugmeler { margin-top: 40px; }
+#ekran-teshis { padding: 50px 80px; }
+#ekran-teshis h1 { font-size: 48px; margin-bottom: 16px; }
+#teshis-cikti {
+  font-family: monospace; font-size: 24px; line-height: 1.35; white-space: pre-wrap;
+  word-break: break-all; height: 780px; overflow: hidden; margin: 0;
+  background: rgba(0,0,0,.25); padding: 16px 20px; border-radius: 10px;
+}
+#ekran-teshis .dugmeler { margin-top: 20px; }
+button, input {
+  font-size: 34px; color: #fff; background: rgba(255,255,255,.12);
+  border: 4px solid transparent; border-radius: 14px; outline: none;
+}
+button { padding: 20px 44px; margin-right: 24px; }
+input { width: 1400px; padding: 20px 28px; }
+button.odak, input.odak { border-color: #ffbe28; background: rgba(255,190,40,.25); }
